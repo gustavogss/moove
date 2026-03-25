@@ -1,29 +1,19 @@
-# Projeto 🚀
+# Moove — Arquitetura SaaS para Geração de Vídeos com IA
 
-O Moove aplicativo que utiliza a técnica de [pomodoro](http://https://pt.wikipedia.org/wiki/T%C3%A9cnica_pomodoro "pomodoro"), propondo desafios durante o seu trabalho para melhorar o foco e a produtividade. Desenvolvido durante o evento da NLW#4 da Rocketseat.
+Este repositório agora inclui uma proposta completa de arquitetura para uma plataforma SaaS de geração automática de vídeos para YouTube em português do Brasil, com foco em:
 
+- geração de roteiro por IA;
+- narração feminina natural e expressiva;
+- montagem de vídeo sem legendas embutidas;
+- editor inteligente e exportação para YouTube.
 
-## Tecnologias e ferramentas utilizadas 🤖 
+## Documento principal
 
-- [ReactJs](https://pt-br.reactjs.org/ "ReactJs")
-- [Next.js](https://nextjs.org/ "Next.js")
-- [TypeScript](https://www.typescriptlang.org/ "TypeScript")
-- [Styled Components](https://styled-components.com/ "Styled Components")
-- [VS Code](https://code.visualstudio.com/ "VS Code") 
+- `docs/plataforma-saas-video-ia-arquitetura.md`
 
+## Como executar o projeto Next.js
 
-## Instalação e uso 🔌
-
-```javascript
-# Abra um terminal. Copie e cole esse comando:
-$ git clone https://github.com/gustavogss/moove.git
-
-# Entre na pasta:
-$ cd moove
-
-# Para instalar as dependências:
-$ yarn install
-
-# Rode o aplicação, com o comando:
-$ yarn dev
-
+```bash
+yarn install
+yarn dev
+```
